@@ -17,3 +17,5 @@ $config['book_msg_cookie_name'] = 'ci_hide_scalar_book_msg';
 
 // If true, keep self-published books on the book index page hidden under a tab  
 $config['index_hide_published'] = true;
+### Added to the bottom of system/application/config/routes.php
+$route['^rdf$'] = "rdf/index";  // rdf/ (system)
