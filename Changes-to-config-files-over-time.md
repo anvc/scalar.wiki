@@ -19,3 +19,5 @@ $config['book_msg_cookie_name'] = 'ci_hide_scalar_book_msg';
 $config['index_hide_published'] = true;
 ### Added to the bottom of system/application/config/routes.php
 $route['^rdf$'] = "rdf/index";  // rdf/ (system)
+### Added to $config['rdf_fields'] array of system/application/config/rdf.php
+'has_part' => 'dcterms:hasPart',
