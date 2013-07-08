@@ -2,7 +2,7 @@ Below is a list of changes to Scalar's config files (kept in system/application/
 
 ## Update: 8 July 2013
 ### Changed in system/application/config/local_settings.php (replaced Soundcloud key with client id)
-// Soundcloud client id
+// Soundcloud client id  
 $config['soundcloud_id'] = '';
 
 ## Update: 6 July 2013
