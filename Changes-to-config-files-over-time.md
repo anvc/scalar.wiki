@@ -1,5 +1,10 @@
 Below is a list of changes to Scalar's config files (kept in system/application/config) as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files.
 
+## Update: 8 July 2013
+### Changed in system/application/config/local_settings.php (replaced Soundcloud key with client id)
+// Soundcloud client id
+$config['soundcloud_id'] = '';
+
 ## Update: 6 July 2013
 ### Added to system/application/config/local_settings.php
 // Digital Public Library of America key  
