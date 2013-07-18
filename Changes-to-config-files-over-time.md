@@ -1,5 +1,38 @@
 Below is a list of changes to Scalar's config files (kept in system/application/config) as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files.
 
+## Update: 18 July 2013
+### Added to system/application/config/local_settings.php
+// Default melon (Scalar skin), must have a corresponding folder in system/application/views/mellons/  
+$config['active_melon'] = 'honeydew';
+### Changed in system/application/config/template.php (replace the bottom with:)
+// Blank wrapper for outputting XML, JSON, or single widgets, etc  
+$template['blank']['template'] = 'arbors/blank/wrapper';  
+$template['blank']['regions'] = array('content'); 
+ 
+// External wrapper for loading external pages in an iframe  
+$template['external']['template'] = 'arbors/external/wrapper';  
+$template['blank']['regions'] = array('content'); 
+ 
+// Admin wrapper including book index page, login, and dashboard area  
+$template['admin']['template'] = 'arbors/admin/wrapper';  
+$template['admin']['regions'] = array('cover', 'content'); 
+ 
+// Scalar's first generation wrapper (2010-2012)  
+$template['html']['template'] = 'arbors/html/wrapper';  
+$template['html']['regions'] = array('content'); 
+ 
+// Scalar's second generation wrapper (2012-)  
+$template['html5_RDFa']['template'] = 'arbors/html5_RDFa/wrapper';  
+$template['html5_RDFa']['regions'] = array('content'); 
+### Added to system/application/language/en/content_lang.php
+$lang['login.index']  		   = 'Index'; 
+$lang['login.guide']  		   = 'Guide'; 
+ 
+$lang['page.no_content_author'] = 'Content hasn\'t yet been added to this page, click Edit below to add some.';  
+$lang['page.no_content']        = 'Content hasn\'t yet been added to this page.'; 
+### Changed to system/application/language/en/content_lang.php  
+$lang['login.manage_content']  = 'Dashboard';
+
 ## Update: 8 July 2013
 ### Changed in system/application/config/local_settings.php (replaced Soundcloud key with client id)
 // Soundcloud client id  
