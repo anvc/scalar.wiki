@@ -25,7 +25,7 @@ $template['html']['regions'] = array('content');
 $template['html5_RDFa']['template'] = 'arbors/html5_RDFa/wrapper';  
 $template['html5_RDFa']['regions'] = array('content'); 
 ### Added to system/application/language/en/content_lang.php
-$lang['login.index']  		   = 'Index'; 
+$lang['login.index']  		   = 'Index';  
 $lang['login.guide']  		   = 'Guide'; 
  
 $lang['page.no_content_author'] = 'Content hasn\'t yet been added to this page, click Edit below to add some.';  
