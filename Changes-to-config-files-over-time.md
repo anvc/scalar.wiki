@@ -1,5 +1,13 @@
 Below is a list of changes to Scalar's config files (kept in system/application/config) as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files.
 
+## Update: 4 September 2013 
+### Added to $config['rdf_fields'] array of system/application/config/rdf.php  
+'user' => 'foaf:homepage',  
+### Changed in system/application/config/rdf.php   
+Replace:  
+$config['ontologies']['artstor'] = array(  
+... with:  
+$config['ontologies']['art'] = array( 
 ## Update: 18 July 2013
 ### Added to system/application/config/local_settings.php
 // Default melon (Scalar skin), must have a corresponding folder in system/application/views/mellons/  
