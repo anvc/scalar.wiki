@@ -1,5 +1,23 @@
 Below is a list of changes to Scalar's config files (kept in system/application/config) as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files.
 
+## Update: 17 September 2013
+### Added to system/application/config/rdf.php
+// Internet Archive allowable filetypes when importing  
+$config['internet_archive']['filetypes'] = array(  
+			'MPEG4',  
+			'512Kb+MPEG4',  
+			'h.264',  
+			'WAVE',  
+			'QuickTime',  
+			'160Kbps+MP3',  
+			'128Kbps+MP3',  
+			'64Kbps+MP3',  
+			'56Kbps+MP3',  
+			'VBR+MP3',  
+			'JPEG+Thumb',  
+			'JPEG',  
+			'Text+PDF'  
+); 
 ## Update: 4 September 2013 
 ### Added to $config['rdf_fields'] array of system/application/config/rdf.php  
 'user' => 'foaf:homepage',  
