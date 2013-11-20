@@ -1,7 +1,5 @@
 If you're looking for documentation about how to use Scalar take a look at the [http://scalar.usc.edu/works/guide/index Scalar User’s Guide].
 
-[[Development Meetings]]
-
 '''Table of contents'''
 * [[Changes to config files over time]] 
 * [[Changelog]]
