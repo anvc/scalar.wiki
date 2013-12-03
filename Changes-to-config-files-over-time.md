@@ -1,5 +1,10 @@
 Below is a list of changes to Scalar's config files as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files.
 
+## Update: 3 December 2013  
+### Added to system/application/config/local_settings.php  
+// Default book index module (note that the index can be rerouted completely in /.htaccess)  
+$config['active_book_list'] = 'book_list';  
+
 ## Update: 23 November 2013 
 ### Added to system/application/language/en/content_lang.php 
 $lang['login.invalid'] 			= 'Invalid email or password';  
