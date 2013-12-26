@@ -1,5 +1,9 @@
 Below is a list of changes to Scalar's config files as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files.
  
+## Update: 26 December 2013  
+### New database field, added to 'scalar_store_content'  
+recent_version_id  int(10)  UNSIGNED  (default) No  (default value) 0  
+
 ## Update: 20 December 2013
 ### Added to $config['rdf_fields'] array of system/application/config/rdf.php   
 'publisher' => 'dcterms:publisher',  
