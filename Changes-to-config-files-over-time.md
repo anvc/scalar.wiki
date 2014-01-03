@@ -1,7 +1,7 @@
 Below is a list of changes to Scalar's config files as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files.
  
 ## Update: 26 December 2013  
-### New database field, added to 'scalar_store_content'  
+### New database field, added to 'scalar_db_content'  
 `recent_version_id` int(10) unsigned NOT NULL DEFAULT '0'   
 
 ## Update: 20 December 2013
