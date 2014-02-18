@@ -1,4 +1,9 @@
 Below is a list of changes to Scalar's config files as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files.
+
+## Update: 17 February 2014 
+### Added to system/application/config/local_settings.php  
+// Default cover module 
+$config['active_cover'] = 'aclsworkbench_cover';  
  
 ## Update: 26 December 2013  
 ### New database field, added to 'scalar_db_content'  
