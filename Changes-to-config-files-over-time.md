@@ -22,7 +22,7 @@ $config['chmod_mode'] = 0775;
 
 ## Update: 17 February 2014 
 ### Added to system/application/config/local_settings.php  
-// Default cover module 
+// Default cover module   
 $config['active_cover'] = 'cover';  
  
 ## Update: 26 December 2013  
