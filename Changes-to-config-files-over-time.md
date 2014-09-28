@@ -3,6 +3,8 @@ Below is a list of changes to Scalar's config files as development of the softwa
 ## Update: 15 August 2014  
 ### Added to 'scalar_db_content'  
 paywall  TINYINT(1) UNSIGNED DEFAULT 0  
+### Added in $config['rdf_fields'] array in system/application/config/rdf.php  
+'paywall' => 'scalar:paywall',  
 
 ## Update: 7 August 2014 
 ### Updated in $config['rdf_fields'] array in system/application/config/rdf.php  
