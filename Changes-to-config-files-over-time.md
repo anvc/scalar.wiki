@@ -1,10 +1,10 @@
 Below is a list of changes to Scalar's config files as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files.
 
 ## Update: 15 August 2014  
-### Added to 'scalar_db_content'  
-paywall  TINYINT(1) UNSIGNED DEFAULT 0  
 ### Added to $config['rdf_fields'] array in system/application/config/rdf.php  
 'paywall' => 'scalar:paywall',  
+### Added to 'scalar_db_content'  
+paywall  TINYINT(1) UNSIGNED DEFAULT 0  
 
 ## Update: 7 August 2014 
 ### Updated in $config['rdf_fields'] array in system/application/config/rdf.php  
