@@ -5,7 +5,8 @@ Below is a list of changes to Scalar's config files as development of the softwa
 **Replace:**   
 // Emails  
 $config['email_replyto_address'] = '';   
-$config['email_replyto_name'] = '';  
+$config['email_replyto_name'] = ''; 
+$config['email_send_live_books_to_admins'] = true;   
 **With:**  
 // Emails  
 $config['email_replyto_address'] = '';   
