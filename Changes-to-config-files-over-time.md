@@ -1,5 +1,23 @@
 Below is a list of changes to Scalar's config files as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files.
 
+## Update: 14 November 2014  
+### Update to system/application/config/local_settings.php  
+Replace:  
+// Emails  
+$config['email_replyto_address'] = '';   
+$config['email_replyto_name'] = '';  
+... with:  
+// Emails  
+$config['email_replyto_address'] = '';   
+$config['email_replyto_name'] = '';  
+// SMTP (leave smtp_host field empty to use phpmailer instead). If using Gmail, you may need to enable access in security settings).  
+$config['smtp_host'] = '';   
+$config['smtp_auth'] = true;   
+$config['smtp_username'] = '';      
+$config['smtp_password'] = '';       
+$config['smtp_secure'] = 'ssl';   // 'ssl' or 'tls'         
+$config['smtp_port'] = 465;  
+
 ## Update: 13 November 2014  
 ### Added to $config['rdf_fields'] array in system/application/config/rdf.php   
 'citation' => 'scalar:citation',  
