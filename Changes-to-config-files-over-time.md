@@ -2,11 +2,11 @@ Below is a list of changes to Scalar's config files as development of the softwa
 
 ## Update: 14 November 2014  
 ### Update to system/application/config/local_settings.php  
-Replace:  
+**Replace:**   
 // Emails  
 $config['email_replyto_address'] = '';   
 $config['email_replyto_name'] = '';  
-... with:  
+**With:**  
 // Emails  
 $config['email_replyto_address'] = '';   
 $config['email_replyto_name'] = '';  
