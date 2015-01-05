@@ -11,7 +11,7 @@ Below is a list of changes to Scalar's config files as development of the softwa
 'user' => 'foaf:homepage',  
 'fullname' => 'dcterms:creator',  
 **Add:**  
-'user' => array('foaf:homepage','prov:wasAttributedTo',  
+'user' => array('foaf:homepage','prov:wasAttributedTo'),  
 'fullname' => 'foaf:name',
 
 ## Update: 14 November 2014  
