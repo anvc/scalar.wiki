@@ -1,6 +1,11 @@
 Below is a list of changes to Scalar's config files as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files.
 
-## Update: 4 January 2014  
+## Update: 12 January 2015  
+### Update to $config['rdf_fields'] array in system/application/config/rdf.php   
+**Remove:**   
+'part_of' => 'dcterms:isPartOf',   
+
+## Update: 4 January 2015  
 ### Update to $config['namespaces'] array in system/application/config/rdf.php
 **Add:**  
 'prov' => 'http://www.w3.org/ns/prov#',
