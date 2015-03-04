@@ -2,4 +2,4 @@ If you're looking for documentation about how to use Scalar take a look at the [
 
 '''Table of contents'''
 * [[Changes to config files over time]] 
-* [[Changelog]]
+* [[Scalar versions for download]]
