@@ -1,1 +1,0 @@
-This page lists versions of Scalar as they are released, and the changes that were made.
