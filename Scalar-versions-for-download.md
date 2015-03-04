@@ -4,3 +4,4 @@ Below is a list of Scalar "versions," with the most recent listed at the top.  T
 
 Scalar "versions" are checkpoints created by the Scalar team. They don't follow a particular philosophy but are rather created a times when Scalar's codebase has been tested on development and live environments (e.g., scalar.usc.edu).  
 
+**We'll begin adding ZIP files in early March 2015.**
