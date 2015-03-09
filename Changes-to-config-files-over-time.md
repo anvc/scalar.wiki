@@ -2,7 +2,7 @@ Below is a list of changes to Scalar's config files and database scheme as devel
 
 ## Update: 8 March 2015  
 ### Added to bottom of system/application/config/rdf.php  
-$config['ontologies']['iptc'] = array(
+$config['ontologies']['iptc'] = array(  
     '2#003' => 'ObjectTypeReference',  
     '2#004' => 'ObjectAttributeReference',  
     '2#005' => 'ObjectName',  
