@@ -1,5 +1,22 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
 
+## Update: 17 March 2015  
+### Add a new file "plugins.php" to system/application/config, with the following contents  
+<?php  
+/**  
+ * @projectDescription	Plugin config for Scalar installations  
+*/  
+  
+$config['plugins'] = array();  
+  
+// Dashboard plugins (present the only supported plugin type)  
+$config['plugins']['dashboard'] = array();  
+  
+// Add new Dashboard plugins below.  The value is the name of the folder in system/application/plugins + the name of  
+// <plugin-name>_pi.php contained in that folder.  It will also be the name of the class (capitalized first letter).  
+$config['plugins']['dashboard'][] = 'transfer';  
+?>  
+ 
 ## Update: 8 March 2015  
 ### Added to bottom of system/application/config/rdf.php  
 $config['ontologies']['iptc'] = array(  
