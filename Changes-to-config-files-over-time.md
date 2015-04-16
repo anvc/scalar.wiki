@@ -1,5 +1,13 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
 
+## Update: 15 April 2015  
+### Added to system/application/language/en/content_lang.php  
+$lang['email.new_comment_subject'] = 'New Comment for "%s"';  
+$lang['email.new_comment_intro'] = 'A new comment has been submitted to the book "%s":';  
+$lang['email.new_comment_outro'] = 'The comment is already live, but you can manage it by logging in to your book below and visiting the Dashboard\'s Comments tab:';  
+$lang['email.new_comment_outro_moderated'] = '<b>The comment isn\'t live yet.</b> To moderate, log in to your book below and visit the Dashboard\'s Comments tab:';  
+$lang['email.new_comment_footer'] = 'Thank you!'."\n\n".'The Scalar Team';  
+  
 ## Update: 17 March 2015  
 ### Add a new file "plugins.php" to system/application/config, with the following contents  
 <?php  
