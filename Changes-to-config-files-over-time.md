@@ -5,7 +5,7 @@ Below is a list of changes to Scalar's config files and database scheme as devel
 $lang['email.new_comment_subject'] = 'New Comment for "%s"';  
 $lang['email.new_comment_intro'] = 'A new comment has been submitted to the book "%s":';  
 $lang['email.new_comment_outro'] = 'The comment is already live, but you can manage it by logging in to your book below and visiting the Dashboard\'s Comments tab:';  
-$lang['email.new_comment_outro_moderated'] = '<b>The comment isn\'t live yet.</b> To moderate, log in to your book below and visit the Dashboard\'s Comments tab:';  
+$lang['email.new_comment_outro_moderated'] = 'The comment isn\'t live yet. To moderate, log in to your book below and visit the Dashboard\'s Comments tab:';  
 $lang['email.new_comment_footer'] = 'Thank you!'."\n\n".'The Scalar Team';  
   
 ## Update: 17 March 2015  
