@@ -1,5 +1,12 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
 
+## Update: 27 April 2015  
+### Update to system/application/config/local_settings.php  
+** Replace:**  
+$config['iframe_redlist'] = array('youtube.com');   
+**With:**  
+$config['iframe_redlist'] = array('youtube.com', 'google.com');   
+  
 ## Update: 18 April 2015  
 ### Update to system/application/config/rdf.php  
 **Replace:**  
