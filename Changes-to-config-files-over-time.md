@@ -7,7 +7,7 @@ Below is a list of changes to Scalar's config files and database scheme as devel
   
 ## Update: 27 April 2015  
 ### Update to system/application/config/local_settings.php  
-** Replace:**  
+**Replace:**  
 $config['iframe_redlist'] = array('youtube.com');   
 **With:**  
 $config['iframe_redlist'] = array('youtube.com', 'google.com');   
