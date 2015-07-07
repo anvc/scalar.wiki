@@ -2,7 +2,7 @@ Below is a list of changes to Scalar's config files and database scheme as devel
 
 ## Update: 7 July 2015  
 ### New database field, added to 'scalar_db_content'  
-`banner` varchar(255) DEFAULT NULL 
+'banner' varchar(255) DEFAULT NULL 
 ### Update to $config['rdf_fields'] array in system/application/config/rdf.php   
 **Add:**     
 'banner' => 'scalar:banner',
