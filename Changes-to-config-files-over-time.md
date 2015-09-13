@@ -1,5 +1,13 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
 
+## Update: 12 September 2015  
+### Update database field in 'scalar_db_content' 
+**Change** category enum('commentary', 'review')  
+**To** category enum('commentary', 'review', 'term')  
+### Update to $config['rdf_fields'] array in system/application/config/rdf.php    
+**Add:**     
+'category' => 'scalar:category',     
+
 ## Update: 7 July 2015  
 ### New database field, added to 'scalar_db_content'  
 'banner' varchar(255) DEFAULT NULL 
