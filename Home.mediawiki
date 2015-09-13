@@ -1,4 +1,4 @@
-If you're looking for documentation about how to use Scalar, take a look at [http://scalar.usc.edu/works/guide/index Scalar User’s Guide] (Scalar 1) | [http://scalar.usc.edu/works/guide2/index Scalar User’s Guide] (Scalar 2).
+If you're looking for documentation about how to use Scalar, take a look at [http://scalar.usc.edu/works/guide/index Scalar User’s Guide for Scalar 1] and [http://scalar.usc.edu/works/guide2/index Scalar User’s Guide for Scalar 2].
 
 '''Table of contents'''
 * [[Changes to config files over time]] 
