@@ -6,7 +6,9 @@ Below is a list of changes to Scalar's config files and database scheme as devel
 **Add** $config['is_https'] = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] == 'on') ? true : false;  
    
 **Remove** $config['base_url'] = 'http' . ((isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] == 'on') ? 's' : '') .'://'.$_SERVER['HTTP_HOST'].str_replace('//','/',dirname($_SERVER['SCRIPT_NAME']).'/');  
-**Add** $config['base_url'] = 'http'.(($config['is_https']) ? 's' : '').'://'.$_SERVER['HTTP_HOST'].str_replace('//','/',dirname($_SERVER['SCRIPT_NAME']).'/');
+**Add** $config['base_url'] = 'http'.(($config['is_https']) ? 's' : '').'://'.$_SERVER['HTTP_HOST'].str_replace('//','/',dirname($_SERVER['SCRIPT_NAME']).'/');  
+
+Some updates have been made to **.htaccess** in the Scalar root folder to support SSL (https).  There is also a template for protecting the filesystem against malicious uploads (e.g., *.php).  
 
 ## Update: 12 September 2015  
 ### Update database field in 'scalar_db_content' 
