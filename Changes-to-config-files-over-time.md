@@ -14,9 +14,9 @@ $config['nypl_key'] = (getenv('SCALAR_NYPL_KEY') ? getenv('SCALAR_NYPL_KEY') : '
 ## Update: 18 November 2015  
 ### Update to system/application/config/config.php   
 **Remove** $config['force_https'] = false;  
-**Add** $config['is_https'] = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] == 'on') ? true : false;  
-   
 **Remove** $config['base_url'] = 'http' . ((isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] == 'on') ? 's' : '') .'://'.$_SERVER['HTTP_HOST'].str_replace('//','/',dirname($_SERVER['SCRIPT_NAME']).'/');  
+  
+**Add** $config['is_https'] = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] == 'on') ? true : false;   
 **Add** $config['base_url'] = 'http'.(($config['is_https']) ? 's' : '').'://'.$_SERVER['HTTP_HOST'].str_replace('//','/',dirname($_SERVER['SCRIPT_NAME']).'/');  
 
 Some updates have been made to **.htaccess** in the Scalar root folder to support SSL (https).  There is also a template for protecting the filesystem against malicious uploads (e.g., *.php).  
