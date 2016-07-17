@@ -5,7 +5,7 @@ Below is a list of changes to Scalar's config files and database scheme as devel
 ALTER TABLE scalar_db_sessions CHANGE ip_address ip_address varchar(45) default '0' NOT NULL  
 
 ## Scalar 2.1  
-### Any update from a previous Scalar version to Scalar 2.1 (not yet created as a release) will involve all Scalar files, not just files kept in system/application  
+### Any update from a previous Scalar version to the Scalar 2.1 release will involve all Scalar files, not just files kept in system/application  
 See UPDATE.TXT for more information 
 
 ## Update: 25 June 2016  
