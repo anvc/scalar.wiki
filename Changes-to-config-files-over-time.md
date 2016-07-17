@@ -1,5 +1,9 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
 
+## Update: 16 July 2016   
+### Any update from a previous Scalar version to Scalar 2.1 (not yet created as a release) will involve the all Scalar files (not just files kept in system/application)  
+See UPDATE.TXT for more information 
+
 ## Update: 25 June 2016  
 ### Add to system/application/config/local_settings.php (not required)  
 // LDAP authentication settings  
