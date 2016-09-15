@@ -1,10 +1,16 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
 
-## 16 July 2016  
+## 14 September 2016  
+### Add to system/application/config/local_settings.php and add new Google ReCAPTCHA keys if desired (Scalar will revert to old ReCAPTCHA if values are left empty)  
+// ReCAPTCHA version 2 key (leave blank for no ReCAPTCHA version 2)    
+$config['recaptcha2_site_key'] = (getenv('SCALAR_RECAPTCHA2_SITE_KEY') ? getenv('SCALAR_RECAPTCHA2_SITE_KEY') : ''); 
+$config['recaptcha2_secret_key'] = (getenv('SCALAR_RECAPTCHA2_SECRET_KEY') ? getenv('SCALAR_RECAPTCHA2_SECRET_KEY') : '');  
+
+## Update: 16 July 2016  
 ### Change to "scalar_db_sessions" database table
 ALTER TABLE scalar_db_sessions CHANGE ip_address ip_address varchar(45) default '0' NOT NULL  
 
-## Scalar 2.1  
+## Version: Scalar 2.1  
 ### Any update from a previous Scalar version to the Scalar 2.1 release will involve all Scalar files, not just files kept in system/application  
 See UPDATE.TXT for more information 
 
