@@ -1,5 +1,10 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
 
+## Update: 11 December 2016 
+### Add to $config['namespaces'] in system/application/config/rdf.php  
+'bibo' => 'http://purl.org/ontology/bibo/',  
+'id3' => 'http://id3.org/id3v2.4.0#'  
+
 ## Update: 14 September 2016  
 ### Add to system/application/config/local_settings.php and add new Google ReCAPTCHA keys if desired (Scalar will revert to old ReCAPTCHA if values are left empty)  
 // ReCAPTCHA version 2 key (leave blank for no ReCAPTCHA version 2)    
