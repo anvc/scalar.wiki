@@ -1,5 +1,18 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
 
+## Update: 3 March 2017  
+### Add to bottom of system/application/config/rdf.php  
+$config['ontologies']['id3'] = array(  
+	'Title',  
+	'Artist',  
+	'Album',  
+	'Year',  
+	'Comment',  
+	'Zero-byte',  
+	'Track',  
+	'Genre'  
+);  
+
 ## Update: 11 December 2016 
 ### Add to $config['namespaces'] in system/application/config/rdf.php  
 'bibo' => 'http://purl.org/ontology/bibo/',  
