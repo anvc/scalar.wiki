@@ -1,5 +1,10 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
 
+## Update: 8 February 2018  
+### Add to system/application/config/local_settings.php  
+// Custom message displayed beneath the registration key field on the register page  
+$config['registration_key_msg'] = '';  
+  
 ## Update: 5 June 2017  
 ### Add to system/application/config/local_settings.php (above "$config['index_hide_published'] = true;")  
 // Whether to activate the self-published books feature on the book index page  
