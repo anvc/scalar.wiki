@@ -1,5 +1,10 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
 
+## Update: 23 April 2018  
+### Add to system/application/config/local_settings.php  
+// YouTube Data API key  
+$config['youtube_data_key'] = (getenv('SCALAR_YOUTUBE_DATA_KEY') ? getenv('SCALAR_YOUTUBE_DATA_KEY') : '');  
+
 ## Update: 8 February 2018  
 ### Add to system/application/config/local_settings.php  
 // Custom message displayed beneath the registration key field on the register page  
