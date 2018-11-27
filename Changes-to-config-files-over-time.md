@@ -1,5 +1,10 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
-
+  
+## Update: 26 November 2018  
+### Add to system/application/config/local_settings.php  
+// Default dashboard ("dashboard", "dashboot") ... setting to "dashboard" will keep the current dashboard but will add an "opt-in" link to dashboot  
+$config['active_dashboard'] = 'dashboard';  
+  
 ## Update: 1 July 2018  
 ### Add to system/application/config/local_settings.php  
 // If true, external hyperlinks will go directly to the external page rather than attempt to be rendered in Scalar's external.php  
