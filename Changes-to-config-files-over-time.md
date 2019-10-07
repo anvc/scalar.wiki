@@ -1,5 +1,16 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
-  
+ 
+## Update: 16 May 2019 
+### Update to bottom of system/application/config/config.php 
+**Remove**  
+function __autoload($class) { 
+    require_once('system/application/arc/ARC2.php'); 
+} 
+**Add** 
+spl_autoload_register(function ($class) { 
+    require_once('system/application/arc/ARC2.php'); 
+}); 
+ 
 ## Update: 22 January 2019  
 ### Run these six MySQL queries on your Scalar database to enable the Editorial Workflow features, which will become available in the 'Editorial' tab of the new Dashboard:  
 ALTER TABLE scalar_db_books ADD COLUMN editorial_is_on tinyint(1) unsigned NOT NULL DEFAULT '0' AFTER is_featured;  
