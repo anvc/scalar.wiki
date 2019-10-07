@@ -4,11 +4,11 @@ Below is a list of changes to Scalar's config files and database scheme as devel
 ### Update to bottom of system/application/config/config.php 
 **Remove**    
 function __autoload($class) {   
-    require_once('system/application/arc/ARC2.php');   
+  require_once('system/application/arc/ARC2.php');   
 }   
 **Add**   
 spl_autoload_register(function ($class) {   
-    require_once('system/application/arc/ARC2.php');   
+  require_once('system/application/arc/ARC2.php');   
 });   
  
 ## Update: 22 January 2019  
