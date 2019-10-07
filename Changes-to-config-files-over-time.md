@@ -2,14 +2,14 @@ Below is a list of changes to Scalar's config files and database scheme as devel
  
 ## Update: 16 May 2019 
 ### Update to bottom of system/application/config/config.php 
-**Remove**  
-function __autoload($class) { 
-    require_once('system/application/arc/ARC2.php'); 
-} 
-**Add** 
-spl_autoload_register(function ($class) { 
-    require_once('system/application/arc/ARC2.php'); 
-}); 
+**Remove**    
+function __autoload($class) {   
+    require_once('system/application/arc/ARC2.php');   
+}   
+**Add**   
+spl_autoload_register(function ($class) {   
+    require_once('system/application/arc/ARC2.php');   
+});   
  
 ## Update: 22 January 2019  
 ### Run these six MySQL queries on your Scalar database to enable the Editorial Workflow features, which will become available in the 'Editorial' tab of the new Dashboard:  
