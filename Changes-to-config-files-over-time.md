@@ -1,14 +1,24 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
- 
+  
+## Update: 21 April 2019  
+### Add to system/application/config/local_settings.php  
+// On the Edit page the first tab, Layout, is the default opened tab; this will allow an override to another tab per book  
+$config['override_edit_page_default_tab'] = array(  
+&nbsp; 'book_0' => array(  // replace 0 with the book's ID  
+&nbsp; &nbsp; 'composite' => '#metadata-pane',  // text pages  
+&nbsp; &nbsp; 'media' => '#metadata-pane'  // media pages   
+&nbsp; )  
+);    
+  
 ## Update: 16 May 2019 
 ### Update to bottom of system/application/config/config.php 
 **Remove**    
 function __autoload($class) {   
-  require_once('system/application/arc/ARC2.php');   
+&nbsp; require_once('system/application/arc/ARC2.php');   
 }   
 **Add**   
 spl_autoload_register(function ($class) {   
-  require_once('system/application/arc/ARC2.php');   
+&nbsp; require_once('system/application/arc/ARC2.php');   
 });   
  
 ## Update: 22 January 2019  
