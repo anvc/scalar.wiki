@@ -1,5 +1,9 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
   
+## Update: 24 July 2019  
+### Add below the "// Emails" section in system/application/config/local_settings.php   
+$config['email_from_address'] = (getenv('SCALAR_EMAIL_FROM_ADDRESS') ? getenv('SCALAR_EMAIL_FROM_ADDRESS') : '');  
+  
 ## Update: 21 April 2019  
 ### Add to system/application/config/local_settings.php  
 // On the Edit page the first tab, Layout, is the default opened tab; this will allow an override to another tab per book  
