@@ -10,7 +10,7 @@ require_once('system/application/arc/vendor/autoload.php');
 Make sure you've also update the function name that contains the above change, as described under **Update: 16 May 2019**.  The final autoload block should look like this:  
   
 spl_autoload_register(function ($class) {  
-  require_once('system/application/arc/vendor/autoload.php');  
+&nbsp; require_once('system/application/arc/vendor/autoload.php');  
 });  
   
 ## Update: 24 July 2019  
