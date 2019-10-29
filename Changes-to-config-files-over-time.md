@@ -1,5 +1,13 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
   
+## Update: 28 October 2019  
+### Add to system/application/config/local_settings.php  
+// Max login attempts (e.g., 10) and the penalty wait time in seconds (e.g., 120)  
+$config['max_login_attempts'] = 6;  
+$config['max_login_attempts_penalty_seconds'] = 120;  
+### Add to system/application/language/en/content_lang.php  
+$lang['login.attempts'] = 'Too many login attempts, try again in a couple minutes';  
+  
 ## Update: 15 October 2019 
 ### Update to bottom of system/application/config/config.php 
 **Remove**     
