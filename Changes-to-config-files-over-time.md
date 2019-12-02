@@ -1,5 +1,35 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
   
+## Update: 2 December 2019 
+### Add to $config['namespaces'] in system/application/config/rdf.php  
+'gpano'	=> 'http://ns.google.com/photos/1.0/panorama/' 
+ 
+### Add to bottom of system/application/config/rdf.php  
+$config['ontologies']['gpano'] = array( 
+ 'UsePanoramaViewer', 
+ 'CaptureSoftware', 
+ 'StitchingSoftware', 
+ 'ProjectionType', 
+ 'PoseHeadingDegrees', 
+ 'PosePitchDegrees', 
+ 'PoseRollDegrees', 
+ 'InitialViewHeadingDegrees', 
+ 'InitialViewPitchDegrees', 
+ 'InitialViewRollDegrees', 
+ 'InitialHorizontalFOVDegrees', 
+ 'FirstPhotoDate', 
+ 'LastPhotoDate', 
+ 'SourcePhotosCount', 
+ 'ExposureLockUsed', 
+ 'CroppedAreaImageWidthPixels', 
+ 'CroppedAreaImageHeightPixels', 
+ 'FullPanoWidthPixels', 
+ 'FullPanoHeightPixels', 
+ 'CroppedAreaLeftPixels', 
+ 'CroppedAreaTopPixels', 
+ 'InitialCameraDolly' 
+); 
+ 
 ## Update: 28 October 2019  
 ### Add to system/application/config/local_settings.php  
 // Max login attempts (e.g., 10) and the penalty wait time in seconds (e.g., 120)  
