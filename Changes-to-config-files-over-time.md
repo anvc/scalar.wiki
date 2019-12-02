@@ -5,30 +5,30 @@ Below is a list of changes to Scalar's config files and database scheme as devel
 'gpano'	=> 'http://ns.google.com/photos/1.0/panorama/' 
  
 ### Add to bottom of system/application/config/rdf.php  
-$config['ontologies']['gpano'] = array( 
- 'UsePanoramaViewer', 
- 'CaptureSoftware', 
- 'StitchingSoftware', 
- 'ProjectionType', 
- 'PoseHeadingDegrees', 
- 'PosePitchDegrees', 
- 'PoseRollDegrees', 
- 'InitialViewHeadingDegrees', 
- 'InitialViewPitchDegrees', 
- 'InitialViewRollDegrees', 
- 'InitialHorizontalFOVDegrees', 
- 'FirstPhotoDate', 
- 'LastPhotoDate', 
- 'SourcePhotosCount', 
- 'ExposureLockUsed', 
- 'CroppedAreaImageWidthPixels', 
- 'CroppedAreaImageHeightPixels', 
- 'FullPanoWidthPixels', 
- 'FullPanoHeightPixels', 
- 'CroppedAreaLeftPixels', 
- 'CroppedAreaTopPixels', 
- 'InitialCameraDolly' 
-); 
+$config['ontologies']['gpano'] = array(  
+ 'UsePanoramaViewer',  
+ 'CaptureSoftware',  
+ 'StitchingSoftware',  
+ 'ProjectionType',  
+ 'PoseHeadingDegrees',  
+ 'PosePitchDegrees',  
+ 'PoseRollDegrees',  
+ 'InitialViewHeadingDegrees',  
+ 'InitialViewPitchDegrees',  
+ 'InitialViewRollDegrees',  
+ 'InitialHorizontalFOVDegrees',  
+ 'FirstPhotoDate',  
+ 'LastPhotoDate',  
+ 'SourcePhotosCount',  
+ 'ExposureLockUsed',  
+ 'CroppedAreaImageWidthPixels',  
+ 'CroppedAreaImageHeightPixels',  
+ 'FullPanoWidthPixels',  
+ 'FullPanoHeightPixels',  
+ 'CroppedAreaLeftPixels',  
+ 'CroppedAreaTopPixels',  
+ 'InitialCameraDolly'  
+);  
  
 ## Update: 28 October 2019  
 ### Add to system/application/config/local_settings.php  
