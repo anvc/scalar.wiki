@@ -2,7 +2,7 @@ Below is a list of changes to Scalar's config files and database scheme as devel
   
 ## Update: 2 December 2019 
 ### Add to $config['namespaces'] in system/application/config/rdf.php  
-'gpano'	=> 'http://ns.google.com/photos/1.0/panorama/' 
+'gpano'	=> 'http<span>://ns</span>.google.com/photos/1.0/panorama/' 
  
 ### Add to bottom of system/application/config/rdf.php  
 $config['ontologies']['gpano'] = array(  
