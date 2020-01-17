@@ -1,5 +1,13 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
   
+## Update: 16 January 2020  
+### Run these five MySQL queries on your Scalar database to speed up some API calls and page loads (they compliment indexes already present on these tables but in the "reverse" direction):  
+CREATE INDEX child_parent ON scalar_db_rel_annotated (child_version_id, parent_version_id);  
+CREATE INDEX child_parent ON scalar_db_rel_contained (child_version_id, parent_version_id);  
+CREATE INDEX child_parent ON scalar_db_rel_referenced (child_version_id, parent_version_id);  
+CREATE INDEX child_parent ON scalar_db_rel_replied (child_version_id, parent_version_id);  
+CREATE INDEX child_parent ON scalar_db_rel_tagged (child_version_id, parent_version_id);  
+  
 ## Update: 2 December 2019 
 ### Add to $config['namespaces'] in system/application/config/rdf.php  
 'gpano'	=> 'http<span>://ns</span>.google.com/photos/1.0/panorama/' 
