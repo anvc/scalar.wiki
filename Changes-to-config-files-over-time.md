@@ -1,7 +1,7 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
   
 ## Update: 13 February 2020.  
-### Additional fields have been added to the "LDAP" section of system/application/local_settings.php, replace the existing section with these lines:  
+### Additional fields have been added to the "LDAP" section of system/application/config/local_settings.php, replace the existing section with these lines:  
 // LDAP authentication settings. 
 $config['use_ldap'] = (getenv('SCALAR_USE_LDAP') ? getenv('SCALAR_USE_LDAP') : false);  // Default: off  
 $config['ldap_server'] = (getenv('SCALAR_LDAP_SERVER') ? getenv('SCALAR_LDAP_SERVER') : "ldap://ldap.server.name");  // Use 'ldap://' prefix even if connecting to ldaps.  
