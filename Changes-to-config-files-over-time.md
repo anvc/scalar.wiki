@@ -9,7 +9,7 @@ CREATE TABLE IF NOT EXISTS scalar_db_rel_grouped (
   KEY parent (parent_version_id)  
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;  
 
-### ... or, if your database was installed with **utf8mb4**, run this statement instead:
+### ... or, if your database was installed with "utf8mb4", run this statement instead:
   
 CREATE TABLE IF NOT EXISTS scalar_db_rel_grouped (  
   parent_version_id int(10) unsigned DEFAULT '0',  
