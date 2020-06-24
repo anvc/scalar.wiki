@@ -1,5 +1,22 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
   
+## Update: 23 June 2020
+### A new database table has been added, run this statement to add the table:  
+  
+CREATE TABLE IF NOT EXISTS scalar_db_rel_grouped (  
+  parent_version_id int(10) unsigned DEFAULT '0',  
+  contents TEXT NOT NULL,  
+  KEY parent (parent_version_id)  
+) ENGINE=MyISAM DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;  
+
+### ... or, if your database was installed with **utf8mb4**, run this statement instead:
+  
+CREATE TABLE IF NOT EXISTS scalar_db_rel_grouped (  
+  parent_version_id int(10) unsigned DEFAULT '0',  
+  contents TEXT NOT NULL,  
+  KEY parent (parent_version_id)  
+) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;  
+  
 ## Update: 13 February 2020.  
 ### Additional fields have been added to the "LDAP" section of system/application/config/local_settings.php, replace the existing section with these lines:  
 // LDAP authentication settings. 
