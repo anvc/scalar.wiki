@@ -1,5 +1,10 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
   
+## Update: 1 September 2020
+### A new database field has been added to the users table, run this statement to add the table:  
+  
+ALTER TABLE scalar_db_users ADD COLUMN previous_passwords TEXT DEFAULT NULL AFTER is_super;    
+  
 ## Update: 23 June 2020
 ### A new database table has been added, run this statement to add the table:  
   
