@@ -1,5 +1,18 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
   
+## Update: 22 September 2020  
+### Add to system/application/config/local_settings.php  
+  
+// To enable two-factor authentication (using the Google Authenticator), enter a salt string here  
+// The string needs to be a 'base32' string 'without equals signs at the end' or the QR barcode will not work  
+$config['google_authenticator_salt'] = '';  
+  
+// Enable stronger-password verification (min 16 characters, can't use previous passwords)  
+$config['strong_password'] = false;  
+  
+// If 'strong_password' is enabled, number of days until the user is requested to reset their password (e.g., 60)  
+$config['strong_password_days_to_reset'] = 60;  
+  
 ## Update: 1 September 2020
 ### A new database field has been added to the users table, run this statement to add the field:  
   
