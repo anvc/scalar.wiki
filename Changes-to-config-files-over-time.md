@@ -3,12 +3,12 @@ Below is a list of changes to Scalar's config files and database scheme as devel
 ## Update: 22 September 2020  
 ### Add to system/application/config/local_settings.php  
   
-// To enable two-factor authentication (using the Google Authenticator), enter a salt string here  
+// To enable two-factor authentication for admin users (using the Google Authenticator), enter a salt string here  
 // The string needs to be a 'base32' string 'without equals signs at the end' or the QR barcode will not work  
 $config['google_authenticator_salt'] = '';  
   
 // Enable stronger-password verification (min 16 characters, can't use previous passwords)  
-$config['strong_password'] = false;  
+$config['strong_password'] = true;  
   
 // If 'strong_password' is enabled, number of days until the user is requested to reset their password (e.g., 60)  
 $config['strong_password_days_to_reset'] = 60;  
