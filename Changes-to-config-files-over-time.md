@@ -1,5 +1,12 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
 
+## Update: 29 July 2021  
+### Add to system/application/language/en/content_lang.php   
+$lang['email.lens_submitted_subject'] = 'New Lens submitted for "%s"';  
+$lang['email.lens_submitted_intro'] = 'A new Lens has been submitted for the book "%s":';  
+$lang['email.lens_submitted_outro'] = 'To review this submission, head to Manage Lenses and select the Lens from the list under Submitted Lenses.';  
+$lang['email.lens_submitted_footer'] = 'Thank you!'."\n\n".'The Scalar Team';  
+
 ## Update: 24 May 2021  
 ### Add to $config['rdf_fields'] in system/application/config/rdf.php    
 'mbox' => 'foaf:mbox',  
