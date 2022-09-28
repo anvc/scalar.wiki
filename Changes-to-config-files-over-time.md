@@ -1,5 +1,12 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
 
+## Update: 28 September 2022
+### Two new database fields have been added to the books table, run this statement to add them:
+
+ALTER TABLE scalar_db_books  
+ADD terms_of_service VARCHAR(255) CHARACTER SET utf8 COLLATE utf8_unicode_ci NULL DEFAULT NULL AFTER created,  
+ADD privacy_policy VARCHAR(255) CHARACTER SET utf8 COLLATE utf8_unicode_ci NULL DEFAULT NULL AFTER terms_of_service;
+
 ## Update: 29 July 2021  
 ### Add to system/application/language/en/content_lang.php   
 $lang['email.lens_submitted_subject'] = 'New Lens submitted for "%s"';  
