@@ -4,7 +4,7 @@ Below is a list of changes to Scalar's config files and database scheme as devel
 ### A new database field have been added to the annotations table, run this statement to add them:
 
 ALTER TABLE scalar_db_rel_annotated
-ADD position_gis VARCHAR(128) CHARACTER SET utf8 COLLATE utf8_unicode_ci NULL DEFAULT NULL position_3d,  
+ADD position_gis VARCHAR(128) CHARACTER SET utf8 COLLATE utf8_unicode_ci NULL DEFAULT NULL AFTER position_3d;
 
 ## Update: 28 September 2022
 ### Two new database fields have been added to the books table, run this statement to add them:
