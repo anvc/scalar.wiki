@@ -1,7 +1,7 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
 
 ## Update: 2 February 2023
-### A new database field have been added to the annotations table, run this statement to add them:
+### A new database field has been added to the annotations table, run this statement to add it:
 
 ALTER TABLE scalar_db_rel_annotated
 ADD position_gis VARCHAR(128) CHARACTER SET utf8 COLLATE utf8_unicode_ci NULL DEFAULT NULL AFTER position_3d;
