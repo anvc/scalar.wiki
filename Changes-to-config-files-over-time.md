@@ -1,5 +1,10 @@
 Below is a list of changes to Scalar's config files and database scheme as development of the software progresses.  For example, a new feature might require a new field in one of the config files. When updating from GitHub to your local Scalar installation, you'll need to add these new fields to the config files or database tables.
 
+## Update: 20 May 2023
+### A new database field has been added to the annotations table, run this statement to add it:
+
+ALTER TABLE `scalar_db_versions` ADD `alt_text` TEXT CHARACTER SET utf8 COLLATE utf8_unicode_ci NOT NULL AFTER `description`;
+
 ## Update: 2 February 2023
 ### A new database field has been added to the annotations table, run this statement to add it:
 
