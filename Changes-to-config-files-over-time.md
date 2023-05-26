@@ -3,7 +3,11 @@ Below is a list of changes to Scalar's config files and database scheme as devel
 ## Update: 20 May 2023
 ### A new database field has been added to the annotations table, run this statement to add it:
 
-ALTER TABLE scalar_db_versions ADD alt_text TEXT CHARACTER SET utf8 COLLATE utf8_unicode_ci NULL DEFAULT NULL AFTER description;
+ALTER TABLE scalar_db_versions ADD alt_text TEXT CHARACTER SET utf8 COLLATE utf8_unicode_ci NULL DEFAULT NULL AFTER description;  
+
+### Also, add to $config['rdf_fields'] in system/application/config/rdf.php
+
+'alt_text' => 'scalar:altText',  
 
 ## Update: 2 February 2023
 ### A new database field has been added to the annotations table, run this statement to add it:
